@@ -56,8 +56,8 @@ export const words = [
   { id: "hideAfromB_jp_en", en: "hide A from B", ja: "BからAを隠す", dir: "jp-en", video: "#" },
   { id: "lie_en_jp", en: "lie", ja: "横になる/うそをつく", dir: "en-jp", video: "#" },
   { id: "lie_jp_en", en: "lie", ja: "横になる/うそをつく", dir: "jp-en", video: "#" },
-  { id: "chooseA_en_jp", en: "choose A", ja: "Aを選ぶ", dir: "en-jp", video: "#" },
-  { id: "chooseA_jp_en", en: "choose A", ja: "Aを選ぶ", dir: "jp-en", video: "#" },
+  { id: "rise_en_jp", en: "rise", ja: "上がる/昇る", dir: "en-jp", video: "#" },
+  { id: "rise_jp_en", en: "rise", ja: "上がる/昇る", dir: "jp-en", video: "#" },
   { id: "followA_en_jp", en: "follow A", ja: "Aについていく／Aに従う", dir: "en-jp", video: "#" },
   { id: "followA_jp_en", en: "follow A", ja: "Aについていく／Aに従う", dir: "jp-en", video: "#" }
 ];
