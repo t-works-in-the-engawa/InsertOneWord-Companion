@@ -58,6 +58,6 @@ export const words = [
   { id: "lie_jp_en", en: "lie", ja: "横になる/うそをつく", dir: "jp-en", video: "#" },
   { id: "rise_en_jp", en: "rise", ja: "上がる/昇る", dir: "en-jp", video: "#" },
   { id: "rise_jp_en", en: "rise", ja: "上がる/昇る", dir: "jp-en", video: "#" },
-  { id: "followA_en_jp", en: "follow A", ja: "Aについていく／Aに従う", dir: "en-jp", video: "#" },
-  { id: "followA_jp_en", en: "follow A", ja: "Aについていく／Aに従う", dir: "jp-en", video: "#" }
+  { id: "fallasleep_en_jp", en: "fall asleep", ja: "眠りにつく", dir: "en-jp", video: "#" },
+  { id: "fallasleep_jp_en", en: "fall asleep", ja: "眠りにつく", dir: "jp-en", video: "#" }
 ];
