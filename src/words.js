@@ -1,9 +1,9 @@
 
 export const words = [
-  { id: "leadtoA_en_jp", en: "lead to A", ja: "Aにつながる", dir: "en-jp", video: "#" },
-  { id: "leadtoA_jp_en", en: "lead to A", ja: "Aにつながる", dir: "jp-en", video: "#" },
-  { id: "takeplace_en_jp", en: "take place", ja: "起こる／開催される", dir: "en-jp", video: "#" },
-  { id: "takeplace_jp_en", en: "take place", ja: "起こる／開催される", dir: "jp-en", video: "#" },
+  { id: "shakehandswithA_en_jp", en: "shake hands with A", ja: "Aと握手する", dir: "en-jp", video: "#" },
+  { id: "shakehandswithA_jp_en", en: "shake hands with A", ja: "Aと握手する", dir: "jp-en", video: "#" },
+  { id: "breakA_en_jp", en: "break A", ja: "Aを壊す/折る", dir: "en-jp", video: "#" },
+  { id: "breakA_jp_en", en: "break A", ja: "Aを壊す/折る", dir: "jp-en", video: "#" },
   { id: "infrontofA_en_jp", en: "in front of A", ja: "Aの前に", dir: "en-jp", video: "#" },
   { id: "infrontofA_jp_en", en: "in front of A", ja: "Aの前に", dir: "jp-en", video: "#" },
   { id: "nexttoA_en_jp", en: "next to A", ja: "Aの隣に", dir: "en-jp", video: "#" },
