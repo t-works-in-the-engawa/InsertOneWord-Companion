@@ -1,4 +1,4 @@
-const CACHE_NAME = "iow-cache-v20261222.00"; // ← 必ずバージョン上げる
+const CACHE_NAME = "iow-cache-v20261225.00"; // ← 必ずバージョン上げる
 
 const BASE_PATH = "/InsertOneWord-Companion/";
 
